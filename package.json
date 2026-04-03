@@ -1,0 +1,32 @@
+{
+  "name": "finance-control",
+  "version": "1.0.0",
+  "description": "Backend to process Gmail invoice (boleto) emails and extract structured data",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon --legacy-watch src/index.js",
+    "start": "node src/index.js",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:deploy": "prisma migrate deploy"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "axios": "^1.8.2",
+    "dayjs": "^1.11.13",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "imapflow": "^1.0.182",
+    "mailparser": "^3.7.2",
+    "node-cron": "^3.0.3",
+    "pdf-parse": "^1.1.1",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14",
+    "prisma": "^5.22.0"
+  }
+}
